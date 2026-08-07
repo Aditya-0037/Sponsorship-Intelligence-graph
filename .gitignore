@@ -1,0 +1,59 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- ingestion caches -------------------------------------------------
+# These are rebuildable from the YouTube API + transcript fetcher.
+# graph.json (the build artifact) is NOT ignored - it must be committed.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/transcripts/*
+!/data/transcripts/.gitkeep
+/data/extracted/*
+!/data/extracted/.gitkeep
+
+# Derived pipeline outputs, all rebuildable. Only graph.json (the deployment
+# artifact) and the hand-curated inputs (channels/aliases/blocklist) are
+# committed.
+/data/videos.json
+/data/channels.resolved.json
+/data/review.json
+/data/brands.json

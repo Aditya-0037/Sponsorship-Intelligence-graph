@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * "The rate card."
+ *
+ * Reference world is the printed media-buying artifact - Nielsen ratings
+ * sheets, two-colour rate cards, insertion orders - not generic dataviz.
+ * Two inks on warm stock, plus one grease pencil reserved for the one
+ * feature this project exists to demo.
+ */
+:root {
+  --paper: #f2ede3;
+  --paper-deep: #e8e1d3;
+  --ink: #17140f;
+  --ink-soft: #5c554a;
+  --rule: #c9c0ae;
+  --stamp: #1d4e5f;
+  --grease: #c8341f;
+  --highlight: #e8c547;
+
+  --rail: 268px;
+  --panel: 380px;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-feature-settings: "kern", "liga";
+  overscroll-behavior: none;
+}
+
+/* Paper tooth. A flat fill reads as a screen; this reads as stock. */
+.paper-grain {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(23, 20, 15, 0.045) 1px, transparent 0);
+  background-size: 4px 4px;
+}
+
+/* Small-caps section label from the sidebar of a media kit. */
+.label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.rule-top {
+  border-top: 1px solid var(--rule);
+}
+
+/* Every figure in the app is tabular. Columns should line up like a sheet. */
+.figure {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visible keyboard focus everywhere, never removed. */
+:where(a, button, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--grease);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+input[type="range"] {
+  accent-color: var(--ink);
+}
+
+::selection {
+  background: var(--highlight);
+  color: var(--ink);
+}
+
+/* Thin, papery scrollbars. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--rule);
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.sheet-in {
+  animation: sheet-in 240ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 320ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

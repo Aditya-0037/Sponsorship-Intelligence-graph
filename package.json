@@ -1,0 +1,51 @@
+{
+  "name": "sponsorship-intelligence-graph",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/graph.test.ts test/extract.test.ts test/node-scale.test.ts test/discovery.test.ts test/intel.test.ts test/shortlist.test.ts",
+    "ingest:channels": "tsx ingest/01-channels.ts",
+    "ingest:videos": "tsx ingest/02-videos.ts",
+    "ingest:transcripts": "python -u ingest/03-transcripts.py",
+    "extract:descriptions": "tsx ingest/04-extract-descriptions.ts",
+    "extract:transcripts": "tsx ingest/05-extract-transcripts.ts",
+    "normalize": "tsx ingest/06-normalize.ts",
+    "build:graph": "tsx ingest/07-build-graph.ts",
+    "ingest:all": "npm run ingest:channels && npm run ingest:videos && npm run ingest:transcripts && npm run extract:descriptions && npm run extract:transcripts && npm run normalize -- --apply && npm run build:graph"
+  },
+  "comment_overrides": [
+    "next pulls in transitive sharp and postcss versions with published high-severity",
+    "advisories (libvips CVEs; postcss sourceMappingURL path traversal). Both are",
+    "patched in-range, so we force the fixed versions rather than take a major Next",
+    "upgrade. sharp is only used by next/image, which this app does not use at all."
+  ],
+  "overrides": {
+    "sharp": "0.35.3",
+    "postcss": "8.5.25"
+  },
+  "dependencies": {
+    "next": "15.5.22",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-force-graph-2d": "1.29.1"
+  },
+  "devDependencies": {
+    "@google/generative-ai": "0.24.1",
+    "@types/node": "20.19.9",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "autoprefixer": "10.4.21",
+    "dotenv": "16.4.7",
+    "eslint": "8.57.1",
+    "eslint-config-next": "15.5.22",
+    "postcss": "8.5.25",
+    "tailwindcss": "3.4.19",
+    "tsx": "4.23.5",
+    "typescript": "5.7.3"
+  }
+}

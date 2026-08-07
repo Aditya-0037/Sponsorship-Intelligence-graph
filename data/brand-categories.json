@@ -1,0 +1,65 @@
+{
+  "_comment": [
+    "Brand -> product category, keyed by canonical slug.",
+    "",
+    "This is what turns 'NordVPN sponsored X' into 'a VPN sponsored X', which",
+    "is the only way competitor logic can work. The Creator Gap asks: which",
+    "creators do my COMPETITORS sponsor that I do not? Without categories there",
+    "is no such thing as a competitor.",
+    "",
+    "Brands with no entry are left uncategorised and excluded from competitor",
+    "reasoning rather than guessed at - a wrong category invents a rivalry that",
+    "does not exist."
+  ],
+
+  "categories": {
+    "vpn": ["nordvpn", "expressvpn", "surfshark", "pia", "protonvpn", "cyberghost", "atlasvpn", "mullvad", "windscribe"],
+    "privacy": ["incogni", "deleteme", "aura", "onerep", "kanary", "privacy"],
+    "password-manager": ["1password", "bitwarden", "dashlane", "lastpass", "keeper", "nordpass"],
+    "antivirus": ["bitdefender", "malwarebytes", "kaspersky", "norton", "mcafee", "eset", "threatlocker", "huntress"],
+    "esim-mobile": ["saily", "mintmobile", "tello", "visible", "helium"],
+
+    "website-builder": ["squarespace", "wix", "webflow", "framer", "hostinger", "namecheap", "bluehost"],
+    "cloud-hosting": ["linode", "digitalocean", "vultr", "hetzner", "cloudways", "railway", "vercel", "netlify", "render", "fly", "cloudflare"],
+    "dev-tools": ["sentry", "datadog", "postman", "warp", "jetbrains", "gitlab", "sonarsource", "snyk", "stepsecurity", "blacksmith", "depot", "clerk", "supabase", "planetscale", "neon", "mongodb", "redis"],
+    "business-software": ["odoo", "notion", "airtable", "monday", "clickup", "asana", "hubspot", "zoho", "dropbox", "gamma", "accio"],
+    "accounting": ["freshbooks", "quickbooks", "intuit", "gusto", "deel", "rippling"],
+
+    "online-learning": ["brilliant", "skillshare", "coursera", "udemy", "masterclass", "datacamp", "codecademy", "bootdev", "educative", "frontendmasters", "scrimba"],
+    "audio-media": ["audible", "blinkist", "shortform", "curiositystream", "nebula", "wondrium"],
+    "newsletter": ["morningbrew", "1440", "thehustle", "milkroad", "groundnews"],
+
+    "creator-audio": ["epidemicsound", "artlist", "musicbed", "soundstripe", "storyblocks", "envato", "motionarray"],
+    "creator-video": ["descript", "opusclip", "riverside", "captions", "capcut", "veed", "kapwing", "streamyard", "canva", "figma", "adobe", "wisprflow"],
+
+    "consumer-electronics": ["anker", "ugreen", "baseus", "belkin", "raycon", "soundcore", "jbl", "bose", "sennheiser", "shokz", "elgato", "logitech", "razer", "corsair", "dji", "wolfbox"],
+    "pc-hardware": ["framework", "lenovo", "dell", "seasonic", "kioxia", "crucial", "sabrent", "ifixit", "pcbway", "jlcpcb", "altium", "pcpartpicker"],
+    "phone-accessories": ["dbrand", "displate", "nomad", "peak", "ridge", "ekster"],
+    "furniture": ["secretlab", "herman", "autonomous", "flexispot"],
+    "power": ["ecoflow", "jackery", "bluetti"],
+
+    "grooming": ["manscaped", "harrys", "dollarshaveclub", "hims", "keeps", "roman", "calderalab", "tiege", "geologie", "lumin", "quip", "fum", "mando"],
+    "supplements": ["ag1", "lmnt", "myprotein", "transparentlabs", "legion", "bulk", "optimum", "ghost", "gfuel", "ryse", "bucked", "joovv"],
+    "meal-kit": ["factor", "hellofresh", "blueapron", "greenchef", "homechef", "everyplate", "trifecta"],
+    "food-drink": ["liquiddeath", "athleticbrewing", "magicspoon", "huel", "soylent", "tradecoffee", "celsius", "david"],
+    "apparel": ["gymshark", "vessi", "allbirds", "rhone", "atoms", "barbellapparel"],
+
+    "sleep": ["eightsleep", "helix", "casper", "purple", "saatva", "brooklinen", "cozyearth", "bearaby"],
+    "health-tracking": ["whoop", "oura", "levels", "function", "zocdoc"],
+    "mental-health": ["betterhelp", "talkspace", "cerebral", "headspace", "calm", "noom"],
+
+    "brokerage": ["webull", "moomoo", "public", "robinhood", "etoro", "trading212", "freetrade"],
+    "investing-platform": ["m1finance", "fundrise", "masterworks", "yieldstreet", "arrived", "groundfloor", "wealthfront", "betterment", "acorns", "stash", "vanguard", "fidelity", "empower"],
+    "banking": ["sofi", "chime", "current", "wise", "revolut", "remitly", "payoneer", "mercury", "ramp", "brex"],
+    "credit": ["kikoff", "creditkarma", "capitalone"],
+    "budgeting": ["rocketmoney", "monarch", "ynab", "copilot"],
+    "insurance": ["policygenius", "ladder", "ethos", "lemonade", "hiscox", "nextinsurance"],
+    "investing-research": ["seekingalpha", "koyfin", "tikr", "simplywallst", "finchat", "stockunlock", "ruleoneinvesting"],
+    "crypto": ["coinbase", "kraken", "ledger", "trezor", "gemini"],
+
+    "gaming": ["worldoftanks", "raid", "warthunder", "genshin", "clashofclans", "jawa"],
+    "browser": ["opera", "operagx", "brave", "duckduckgo", "kagi", "perplexity"],
+    "cashback": ["honey", "rakuten", "ibotta", "fetch"],
+    "recruiting": ["ziprecruiter", "indeed"]
+  }
+}

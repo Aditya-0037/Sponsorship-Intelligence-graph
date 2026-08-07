@@ -1,0 +1,81 @@
+{
+  "_comment": [
+    "Curated gazetteer of real creator-economy sponsors, keyed by canonical slug.",
+    "",
+    "Used by 06-normalize.ts as an evidence gate, not as a filter. A brand in",
+    "this list is accepted on a single mention. A brand NOT in this list needs",
+    "corroboration: at least 2 mentions, or 1 mention carrying an affiliate /",
+    "tracking parameter.",
+    "",
+    "This exists because the long tail is the problem. On the real corpus, 697",
+    "of 728 brands had exactly one creator - overwhelmingly one-off outbound",
+    "links, not sponsorships. A frequency threshold alone would also discard",
+    "genuine small sponsors, so the gazetteer buys them an exemption.",
+    "",
+    "Adding a name here only lowers its evidence bar. It never invents an edge."
+  ],
+
+  "sponsors": [
+    "squarespace", "wix", "shopify", "hostinger", "namecheap", "bluehost",
+    "webflow", "framer", "notion", "airtable", "monday", "clickup", "asana",
+    "odoo", "hubspot", "zoho", "freshbooks", "quickbooks", "intuit",
+
+    "nordvpn", "expressvpn", "surfshark", "pia", "protonvpn", "cyberghost",
+    "atlasvpn", "mullvad", "windscribe", "saily",
+    "incogni", "deleteme", "aura", "onerep", "kanary",
+    "1password", "bitwarden", "dashlane", "lastpass", "keeper", "nordpass",
+    "bitdefender", "malwarebytes", "kaspersky", "norton", "mcafee", "eset",
+
+    "brilliant", "skillshare", "coursera", "udemy", "masterclass", "datacamp",
+    "codecademy", "boot", "bootdev", "educative", "frontendmasters", "scrimba",
+    "curiositystream", "nebula", "wondrium", "audible", "blinkist", "shortform",
+    "groundnews", "morningbrew", "1440", "thehustle", "milkroad",
+
+    "linode", "digitalocean", "vultr", "hetzner", "cloudways", "railway",
+    "vercel", "netlify", "render", "fly", "supabase", "planetscale", "neon",
+    "mongodb", "redis", "sentry", "datadog", "postman", "warp", "jetbrains",
+    "github", "gitlab", "jetbrains", "sonarsource", "snyk", "stepsecurity",
+    "blacksmith", "depot", "namecheap", "cloudflare", "wisprflow",
+
+    "dbrand", "anker", "ugreen", "baseus", "belkin", "raycon", "soundcore",
+    "jbl", "bose", "sennheiser", "audiotechnica", "shure", "elgato", "logitech",
+    "razer", "corsair", "secretlab", "herman", "autonomous", "flexispot",
+    "framework", "lenovo", "dell", "hp", "acer", "gigabyte", "seasonic",
+    "kioxia", "crucial", "sabrent", "ifixit", "pcbway", "jlcpcb", "altium",
+    "wolfbox", "ecoflow", "jackery", "bluetti", "anua", "ridge", "ekster",
+    "nomad", "peak", "displate", "atoms", "vessi", "allbirds", "rhone",
+
+    "manscaped", "harrys", "dollarshaveclub", "hims", "keeps", "roman",
+    "calderalab", "tiege", "geologie", "lumin", "quip", "fum", "mando",
+    "athleticgreens", "ag1", "lmnt", "liquiddeath", "athleticbrewing",
+    "magicspoon", "huel", "soylent", "factor", "hellofresh", "blueapron",
+    "greenchef", "homechef", "everyplate", "trifecta", "tradecoffee",
+    "myprotein", "gymshark", "transparentlabs", "legion", "bulk", "optimum",
+    "ghost", "gfuel", "celsius", "david", "davidprotein", "ryse", "bucked",
+
+    "whoop", "eightsleep", "oura", "helix", "casper", "purple", "saatva",
+    "brooklinen", "cozyearth", "bearaby", "hatch", "levels", "function",
+    "betterhelp", "talkspace", "cerebral", "headspace", "calm", "noom",
+
+    "webull", "moomoo", "public", "robinhood", "etoro", "trading212", "freetrade",
+    "m1finance", "fundrise", "masterworks", "yieldstreet", "arrived", "groundfloor",
+    "wealthfront", "betterment", "acorns", "stash", "sofi", "chime", "current",
+    "kikoff", "creditkarma", "rocketmoney", "monarch", "ynab", "copilot",
+    "policygenius", "ladder", "ethos", "lemonade", "hiscox", "nextinsurance",
+    "seekingalpha", "koyfin", "tikr", "simplywallst", "finchat", "stockunlock",
+    "wise", "revolut", "remitly", "payoneer", "mercury", "ramp", "brex",
+    "coinbase", "kraken", "ledger", "trezor", "gemini", "crypto",
+
+    "epidemicsound", "artlist", "musicbed", "soundstripe", "storyblocks",
+    "envato", "motionarray", "descript", "opusclip", "riverside", "captions",
+    "canva", "figma", "adobe", "capcut", "veed", "kapwing", "streamyard",
+    "squareup", "gusto", "deel", "rippling", "ziprecruiter", "indeed",
+
+    "opera", "operagx", "brave", "duckduckgo", "kagi", "perplexity",
+    "worldoftanks", "raid", "warthunder", "genshin", "clashofclans",
+    "mintmobile", "tello", "visible", "us mobile", "helium",
+    "honey", "rakuten", "capitalone", "ibotta", "fetch",
+    "established", "establishedtitles", "shopsolar", "sanebox", "aterna",
+    "beehiiv", "convertkit", "kit", "ghost", "substack"
+  ]
+}

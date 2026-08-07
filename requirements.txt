@@ -1,0 +1,5 @@
+# Only for ingest/03-transcripts.py. Nothing at runtime depends on Python.
+#
+# 1.2.3 is the first release that supports Python 3.14 - everything at or
+# below 1.2.2 caps out at <3.14 and will not install on a current interpreter.
+youtube-transcript-api==1.2.4
