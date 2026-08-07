@@ -100,11 +100,18 @@ export default function Explorer({
   }, [filters, mode, selected]);
 
   // Apply a focus token that arrived from the URL once nodes are known.
+  //
+  // Each token is applied exactly once, tracked by nonce. Depending on
+  // `selected` here instead would make closing the panel re-run this effect,
+  // find the still-live token, and immediately re-select the same node - so
+  // ESC and the close button would appear to do nothing at all.
+  const appliedFocus = useRef<number | null>(null);
   useEffect(() => {
-    if (!focusToken || selected) return;
+    if (!focusToken || appliedFocus.current === focusToken.nonce) return;
+    appliedFocus.current = focusToken.nonce;
     const node = nodeById.get(focusToken.id);
     if (node) setSelected(node);
-  }, [focusToken, nodeById, selected]);
+  }, [focusToken, nodeById]);
 
   const graphFilter = useMemo(() => toGraphFilter(filters), [filters]);
 
